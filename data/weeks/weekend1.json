@@ -2,13 +2,14 @@
 	"storyName": "Due Debts",
 	"hideFreeplay": false,
 	"weekBackground": "phillystreets",
-	"weekBefore": "week7",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
+	"weekBefore": "week7",
 	"startUnlocked": true,
+	"hideStoryMode": false,
 	"weekCharacters": [
 		"darnell",
 		"pico-player",
@@ -18,40 +19,23 @@
 		[
 			"Darnell",
 			"darnell",
-			[
-				65,
-				60,
-				174
-			]
+			-9216336
 		],
 		[
 			"lit up",
 			"darnell",
-			[
-				65,
-				60,
-				174
-			]
+			-9216336
 		],
 		[
 			"2hot",
 			"darnell",
-			[
-				65,
-				60,
-				174
-			]
+			-9216336
 		],
 		[
 			"blazin",
 			"darnell",
-			[
-				65,
-				60,
-				174
-			]
+			-9216336
 		]
 	],
-	"hideStoryMode": false,
 	"weekName": "Weekend 1"
 }
