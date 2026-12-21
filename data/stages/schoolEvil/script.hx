@@ -48,7 +48,7 @@ function onUpdate(elapsed)
 
 function onEvent(eventName, value1, value2)
 {
-	if (eventName == 'Trigger BG Ghouls')
+	if (eventName == 'Trigger BG Ghouls' && !ClientPrefs.lowQuality)
 	{
 		bgGhouls.dance(true);
 		bgGhouls.visible = true;
