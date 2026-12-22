@@ -288,10 +288,7 @@ function onStartCountdown()
 		
 		dadGroup.visible = boyfriendGroup.visible = gfGroup.visible = false;
 
-		camFollowTween.cancel();
-		isCameraOnForcedPos = true;
-		camFollowPoint.set(getCharacterCameraPos(dad).x + 350, getCharacterCameraPos(dad).y);
-		FlxG.camera.snapToTarget();
+		focusCamera("opponent", 350, 0, 4, "INSTANT", true);
 
 		new FlxTimer(cutsceneTimerManager).start(0.01, () -> {
 			cutsceneMusic.play(false);
@@ -300,18 +297,18 @@ function onStartCountdown()
 
 		new FlxTimer(cutsceneTimerManager).start(6.308, () -> {
 			camChangeZoom(1.2, 0.5, 'quartInOut');
-			focusCamera("position", camFollowPoint.x, camFollowPoint.y - 120, 0.75, "quartInOut", true);
+			focusCamera("position", camFollow.x, camFollow.y - 120, 0.75, "quartInOut", true);
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(8.559, () -> {
-			focusCamera("position", camFollowPoint.x - 40, camFollowPoint.y, 1.9, "expoOut", true);
+			focusCamera("position", camFollow.x - 40, camFollow.y, 1.9, "CLASSIC", true);
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(11.159, () -> {
 			cameraSpeed = 0.3;
 					
 			camChangeZoom(0.74, 2.8, 'quartInOut');
-			focusCamera("position", camFollowPoint.x, camFollowPoint.y - 200, 2.8, "quartInOut", true);
+			focusCamera("position", camFollow.x, camFollow.y - 200, 2.8, "quartInOut", true);
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(13.639, () -> {
@@ -327,7 +324,7 @@ function onStartCountdown()
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(27.889, () -> {
-			focusCamera("position", camFollowPoint.x - 30, camFollowPoint.y, 1.9 * 1.5, "expoOut", true);
+			focusCamera("position", camFollow.x - 30, camFollow.y, 1.9 * 1.5, "expoOut", true);
 			camGame.shake(0.05, 0.01);
 
 			cutsceneSkipped = true;
@@ -380,8 +377,8 @@ function skipCutscene()
 	new FlxTimer().start(0.5, _ ->
 	{
 		camOther.fade(0xFF000000, 0.5, true, null, true);
-		camFollowPoint.x = getCharacterCameraPos(dad).x;
-		camFollowPoint.y = getCharacterCameraPos(dad).y;
+		camFollow.x = getCharacterCameraPos(dad).x;
+		camFollow.y = getCharacterCameraPos(dad).y;
 		
 		cutsceneTimerManager.clear();
 		cutsceneMusic.stop();

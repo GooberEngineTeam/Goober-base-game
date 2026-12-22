@@ -311,7 +311,7 @@ function tankIntro()
 			defaultCamZoom *= 1.2;
 			
 			FlxTimer.wait(3, () -> {
-				focusCamera("position", camFollowPoint.x + 550, camFollowPoint.y + 50, 1.9, "expoOut", true);
+				focusCamera("position", camFollow.x + 550, camFollow.y + 50, 1.9, "CLASSIC", true);
 			});
 			
 			FlxTimer.wait(4.5, () -> {
@@ -321,7 +321,7 @@ function tankIntro()
 			});
 			
 			FlxTimer.wait(6, () -> {
-				focusCamera("position", camFollowPoint.x - 550, camFollowPoint.y - 50, 1.9, "expoOut", true);
+				focusCamera("position", camFollow.x - 550, camFollow.y - 50, 1.9, "CLASSIC", true);
 				
 				tankman.playAnim('ugh2');
 				FlxG.sound.play(Paths.sound('week7/killYou'));
@@ -420,7 +420,7 @@ function tankIntro()
 			camChangeZoom(0.9 * 1.2, 1, 'quadInOut');
 			
 			FlxTimer.wait(15.2, () -> {
-				FlxTween.tween(camFollowPoint, {x: 650, y: 300}, 1.9, {ease: FlxEase.expoOut});
+				focusCamera("position", 650, 300, 4, "CLASSIC");
 				camChangeZoom(0.9 * 1.2 * 1.2, 2.25, 'quadInOut');
 				gfDance.visible = false;
 				gfCutscene.alpha = 1;
@@ -462,14 +462,7 @@ function tankIntro()
 				tankman.playAnim('stress2', true);
 			});
 			FlxTimer.wait(20, () -> {
-				if (camFollowTween != null) camFollowTween.cancel();
-				camFollowTween = FlxTween.tween(camFollowPoint, {
-					x: dad.x + 500,
-					y: dad.y + 170
-				}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-						camFollowTween = null;
-					}
-				});
+				focusCamera("position", dad.x + 500, dad.y + 170, 4, "CLASSIC");
 			});
 			FlxTimer.wait(31.2, () -> {
 				boyfriend.playAnim('singUPmiss', true);
@@ -481,7 +474,7 @@ function tankIntro()
 					}
 				};
 				
-				camFollowPoint.set(boyfriend.x + 280, boyfriend.y + 200);
+				focusCamera("position", boyfriend.x + 280, boyfriend.y + 200, 4, "CLASSIC");
 				cameraSpeed = 12;
 				camChangeZoom(1.25, 0.25, 'elasticOut');
 			});
@@ -520,7 +513,7 @@ function zoomBack()
 {
 	var camPosX:Float = 630;
 	var camPosY:Float = 425;
-	camFollowPoint.set(camPosX, camPosY);
+	focusCamera("position", camPosX, camPosY, 4, "CLASSIC");
 	defaultCamZoom = 0.8;
 	cameraSpeed = 1;
 	

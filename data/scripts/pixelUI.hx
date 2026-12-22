@@ -7,7 +7,7 @@ function onCreatePost() {
 			j.camDisplacement = 10;
 	}
 
-	cameraSpeed = 4;
+	// cameraSpeed = 4;
 	FlxG.camera.pixelPerfectRender = true;
 
 	countdownPrefix = 'pixelUI/';
@@ -52,7 +52,8 @@ function onCountdownTick(tick) {
 
 var last = 0;
 
-function onSpawnNoteSplash(splash) {
+function onSpawnNoteSplash(splash)
+{
 	final rand = FlxG.random.int(1, 3, [last]);
 	last = rand;
 

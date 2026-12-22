@@ -5,7 +5,5 @@
 
     "windowTitle": "Friday Night Funkin",
     "iconFile": "UI/icon64",
-    "defaultTransition": "swipe",
-
-    "defaultHUDClass": "BaseGameHUD"
+    "defaultTransition": "swipe"
 }

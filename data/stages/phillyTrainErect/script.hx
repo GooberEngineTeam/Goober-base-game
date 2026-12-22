@@ -223,7 +223,6 @@ function onStartCountdown()
 			}
 		}
 
-		camFollowTween.cancel();
 		snapCamToPos(675, 525, true);
 
 		new FlxTimer(cutsceneTimerManager).start(0.3, () -> {
@@ -237,25 +236,13 @@ function onStartCountdown()
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(4, () -> {
-			camFollowTween = FlxTween.tween(camFollowPoint, {
-				x: cigarHolderCamPos[0],
-				y: cigarHolderCamPos[1]
-			}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-					camFollowTween = null;
-				}
-			});
+			focusCamera("position", cigarHolderCamPos[0], cigarHolderCamPos[1], 4, "CLASSIC");
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(6.29, () -> {
 			FlxG.sound.play(Paths.sound('week3/cutscene/picoShoot'), 1.0);
 			
-			camFollowTween = FlxTween.tween(camFollowPoint, {
-				x: shooterCamPos[0],
-				y: shooterCamPos[1]
-			}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-					camFollowTween = null;
-				}
-			});
+			focusCamera("position", shooterCamPos[0], shooterCamPos[1], 4, "CLASSIC");
 		});
 
 		new FlxTimer(cutsceneTimerManager).start(8.75, () -> {
@@ -271,13 +258,8 @@ function onStartCountdown()
 			});
 			// cutting off skipping here. really dont think its needed after this point and it saves problems from happening
 
-			camFollowTween = FlxTween.tween(camFollowPoint, {
-				x: cigarHolderCamPos[0],
-				y: cigarHolderCamPos[1]
-			}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-					camFollowTween = null;
-				}
-			});
+			focusCamera("position", cigarHolderCamPos[0], cigarHolderCamPos[1], 4, "CLASSIC");
+
 			if (explode)
 			{
 				gf.playAnim('drop70', true);
@@ -326,17 +308,7 @@ function onStartCountdown()
 					can = false;
 					startCountdown();
 
-					camFollowTween = FlxTween.tween(camFollowPoint, {
-						x: getCharacterCameraPos(boyfriend).x,
-						y: getCharacterCameraPos(boyfriend).y
-					}, 1.9, {
-						ease: FlxEase.sineInOut,
-						onComplete: function(twn:FlxTween)
-						{
-							camFollowTween = null;
-						}
-					});
-
+					focusCamera("player", 0, 0, 1.9, "sineInOut");
 					camChangeZoom(1.1, 1.9, 'sineInOut');
 				}
 				else
@@ -368,17 +340,7 @@ function onStartCountdown()
 				can = false;
 				startCountdown();
 
-				camFollowTween = FlxTween.tween(camFollowPoint, {
-					x: getCharacterCameraPos(boyfriend).x,
-					y: getCharacterCameraPos(boyfriend).y
-				}, 1.9, {
-					ease: FlxEase.sineInOut,
-					onComplete: function(twn:FlxTween)
-					{
-						camFollowTween = null;
-					}
-				});
-
+				focusCamera("player", 0, 0, 1.9, "sineInOut");
 				camChangeZoom(1.1, 1.9, 'sineInOut');
 			}
 			cutsceneMusic.stop();
@@ -399,8 +361,8 @@ function skipCutscene()
 	new FlxTimer().start(0.5, _ ->
 	{
 		camOther.fade(0xFF000000, 0.5, true, null, true);
-		camFollowPoint.x = getCharacterCameraPos(boyfriend).x;
-		camFollowPoint.y = getCharacterCameraPos(boyfriend).y;
+		camFollow.x = getCharacterCameraPos(boyfriend).x;
+		camFollow.y = getCharacterCameraPos(boyfriend).y;
 		
 		cutsceneTimerManager.clear();
 		cutsceneMusic.stop();

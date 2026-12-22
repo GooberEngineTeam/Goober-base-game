@@ -7,6 +7,6 @@
 
     "difficulties": ["erect", "nightmare"],
 
-    "freeplayColor": "#9271FD",
+    "freeplayColor": "0xFF9271FD",
     "freeplayIcon": "dad"
 }

@@ -405,7 +405,7 @@ function onStartCountdown()
 				camGame.visible = false;
 				camHUD.alpha = 0;
 
-				var cutscene = new FunkinVideoSprite(false);
+				var cutscene = new FunkinVideoSprite(0, 0, false, false);
 				cutscene.load(Paths.video("darnellCutscene"));
 				cutscene.cameras = [camOther];
 				cutscene.play();
@@ -422,7 +422,7 @@ function onStartCountdown()
 					
 					playHUD.visible = false;
 					cameraSpeed = 5;
-					defaultCamZoom = 1.3;
+					FlxG.camera.zoom = defaultCamZoom = 1.3;
 					dad.canDance = false;
 					boyfriend.canDance = false;
 					boyfriend.playAnim('intro1', true);
@@ -434,20 +434,20 @@ function onStartCountdown()
 					});
 					
 					FlxTimer.wait(2, () -> {
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x + 350, y: getCharacterCameraPos(dad).y}, 2.5, {ease: FlxEase.quadInOut});
+						focusCamera("opponent", 350, 0, 2.5, "quadInOut");
 					});
 					
 					FlxTimer.wait(5, () -> {
 						dad.playAnim('lightCan', true);
 						FlxG.sound.play(Paths.sound('weekend1/Darnell_Lighter'));
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x + 150}, 0.5, {ease: FlxEase.quadInOut});
+						focusCamera("opponent", 150, 0, 0.5, "quadInOut");
 						camChangeZoom(0.9, 0.625, 'quadInOut');
 					});
 					
 					FlxTimer.wait(6, () -> {
 						boyfriend.playAnim('cock', true);
 						FlxG.sound.play(Paths.sound('weekend1/Gun_Prep'));
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x + 500, y: getCharacterCameraPos(dad).y}, 0.4, {ease: FlxEase.quadInOut});
+						focusCamera("opponent", 500, 0, 0.4, "quadInOut");
 					});
 					
 					FlxTimer.wait(6.4, () -> {
@@ -455,7 +455,7 @@ function onStartCountdown()
 						FlxG.sound.play(Paths.sound('weekend1/Kick_Can_UP'));
 						cutsceneCan.animation.play('up');
 						cutsceneCan.visible = true;
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x + 350, y: getCharacterCameraPos(dad).y}, 0.5, {ease: FlxEase.quadInOut});
+						focusCamera("opponent", 350, 0, 0.5, "quadInOut");
 					});
 					
 					FlxTimer.wait(6.9, () -> {
@@ -468,12 +468,11 @@ function onStartCountdown()
 					FlxTimer.wait(7.1, () -> {
 						boyfriend.playAnim('intro2', true);
 						FlxG.sound.play(Paths.soundRandom('weekend1/shots/shot', 1, 4));
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x + 100, y: getCharacterCameraPos(dad).y - 25}, 2.5, {ease: FlxEase.quadInOut});
+						focusCamera("opponent", 100, -25, 2.5, "quadInOut");
 						cutsceneCan.visible = false;
 						cutsceneSpraycan();
 						
-						for (i in darkenable)
-							FlxTween.color(i, 1, 0xFF3F3F3F, FlxColor.WHITE);
+						for (i in darkenable) FlxTween.color(i, 1, 0xFF3F3F3F, FlxColor.WHITE);
 					});
 					
 					FlxTimer.wait(7.9, () -> {
@@ -491,13 +490,10 @@ function onStartCountdown()
 					
 					FlxTimer.wait(10, () -> {
 						camChangeZoom(0.77, 2, 'sineInOut');
-						FlxTween.tween(camFollowPoint, {x: getCharacterCameraPos(dad).x, y: getCharacterCameraPos(dad).y}, 2,
-							{
-								ease: FlxEase.sineInOut,
-								onComplete: () -> {
-									isCameraOnForcedPos = false;
-								}
-							});
+						focusCamera("opponent", 0, 0, 2, "sineInOut", true, function() {
+							isCameraOnForcedPos = false;
+						});
+						
 						FlxG.sound.music.stop();
 						cameraSpeed = 1;
 						
@@ -575,7 +571,7 @@ function blazin_intro()
 		});
 
 		FlxTimer.wait(2, () -> {
-			FlxTween.tween(camFollowPoint, {x:1500.25, y: 855}, 2.5, {ease: FlxEase.quadInOut});
+			focusCamera("position", 1500.25, 855, 2.5, "quadInOut", false);
 		});
 	});
 	cutscene.load(Paths.video("2hotCutscene"));
@@ -749,8 +745,8 @@ function opponentNoteHit(note)
 			lightCanSnd.play(true, sndTime - 65);
 			
 			cameraSpeed = 2;
-			camChangeZoomAdjust(0.1, 1.9, FlxEase.expoOut);
-			focusCamera("opponent", -100, 0, 1.9, "expoOut", true);
+			camChangeZoom(defaultCamZoom + 0.1, 1.9, "CLASSIC");
+			focusCamera("opponent", -100, 0, 1.9, "CLASSIC", true);
 			
 		case 'kickcan':
 			dad.holdTimer = 0;
@@ -762,8 +758,8 @@ function opponentNoteHit(note)
 
 			cameraSpeed = 1.5;
 
-			camChangeZoomAdjust(0, 1.9, FlxEase.expoOut);
-			focusCamera("opponent", 300, 0, 1.9, "expoOut", true);
+			camChangeZoom(defaultCamZoom - 0.1, 1.9, "CLASSIC");
+			focusCamera("opponent", 300, 0, 1.9, "CLASSIC", true);
 			
 			new FlxTimer().start(1.1, function(_) {
 				isCameraOnForcedPos = false;

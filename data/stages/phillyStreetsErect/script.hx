@@ -662,14 +662,9 @@ function opponentNoteHit(note)
 			isCameraOnForcedPos = true;
 			defaultCamZoom += 0.1;
 			moveCamera(true);
-			game.cameraSpeed = 2;
-			if (camFollowTween != null) camFollowTween.cancel();
-			camFollowTween = FlxTween.tween(camFollowPoint, {
-				x: getCharacterCameraPos(dad).x - 100
-			}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-					camFollowTween = null;
-				}
-			});
+			cameraSpeed = 2;
+			camChangeZoom(defaultCamZoom + 0.1, 1.9, "CLASSIC");
+			focusCamera("opponent", -100, 0, 1.9, "CLASSIC", true);
 		case 'kickcan':
 			dad.holdTimer = 0;
 			dad.playAnim('kickCan', true);
@@ -677,15 +672,11 @@ function opponentNoteHit(note)
 			kickCanSnd.play(true, sndTime - 50);
 			cutsceneCan.animation.play('up');
 			cutsceneCan.visible = true;
-			if (camFollowTween != null) camFollowTween.cancel();
-			camFollowTween = FlxTween.tween(camFollowPoint, {
-				x: camFollowPoint.x + 500
-			}, 1.9, {ease: FlxEase.expoOut, onComplete: function(twn:FlxTween) {
-					camFollowTween = null;
-				}
-			});
+			
 			cameraSpeed = 1.5;
-			defaultCamZoom -= 0.1;
+
+			camChangeZoom(defaultCamZoom - 0.1, 1.9, "CLASSIC");
+			focusCamera("opponent", 300, 0, 1.9, "CLASSIC", true);
 			
 			new FlxTimer().start(1.1, function(_) {
 				isCameraOnForcedPos = false;

@@ -28,7 +28,6 @@ function onStartCountdown() {
 			}
 		});
 		FlxG.sound.play(Paths.sound('week5/Lights_Turn_On'));
-		camFollowTween.cancel();
 		snapCamToPos(425, -2050, true);
 		FlxG.camera.zoom = 1.5;
 
