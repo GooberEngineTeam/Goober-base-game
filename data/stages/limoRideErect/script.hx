@@ -96,7 +96,7 @@ function onLoad()
 	limo = new BGSprite('backgrounds/limo/erect/limoDrive', -120, 550, 1, 1, ['Limo stage'], true);
 	limo.zIndex = 150;
 
-	fastCar = new BGSprite('backgrounds/limo/fastCarLol', -300, 160);
+	fastCar = new BGSprite('backgrounds/limo/fast-car', -300, 160);
 	fastCar.active = true;
 	fastCar.zIndex = 500;
     fastCar.shader = colorShader.shader;
