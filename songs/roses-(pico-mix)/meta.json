@@ -13,7 +13,7 @@
 		"Xploshi (ft. Saruky)"
 	],
 	"displayName": "Roses (Pico Mix)",
-	"freeplayColor": "#FF78BF",
+	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

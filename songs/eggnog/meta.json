@@ -1,10 +1,20 @@
 {
-    "songName": "eggnog",
-    "displayName": "Eggnog",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#F9CF51",
-    "freeplayIcon": "parents"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "parents",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Eggnog",
+	"freeplayColor": "0xFFF9CF51",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

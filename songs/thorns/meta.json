@@ -1,10 +1,20 @@
 {
-    "songName": "thorns",
-    "displayName": "Thorns",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#FF78BF",
-    "freeplayIcon": "spirit-pixel"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "spirit-pixel",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Thorns",
+	"freeplayColor": "0xFFFF78BF",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

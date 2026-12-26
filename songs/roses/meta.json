@@ -1,10 +1,21 @@
 {
-    "songName": "roses",
-    "displayName": "Roses",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH", "Spazkid"],
-
-    "freeplayColor": "#FF78BF",
-    "freeplayIcon": "senpai-angry-pixel"
+	"charters": [
+		"ninjamuffin99",
+		"MtH",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "senpai-angry-pixel",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Roses",
+	"freeplayColor": "0xFFFF78BF",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

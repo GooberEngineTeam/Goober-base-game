@@ -1,10 +1,21 @@
 {
-    "songName": "monster",
-    "displayName": "Monster",
-
-    "composers": ["Bassetfilms"],
-    "charters": ["ChaoticGamerCG", "MtH", "Spazkid"],
-
-    "freeplayColor": "#223344",
-    "freeplayIcon": "monster"
+	"charters": [
+		"ChaoticGamerCG",
+		"MtH",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "monster",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Bassetfilms"
+	],
+	"displayName": "Monster",
+	"freeplayColor": "0xFF223344",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

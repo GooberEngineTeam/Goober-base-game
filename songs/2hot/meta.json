@@ -1,10 +1,21 @@
 {
-    "songName": "2hot",
-    "displayName": "2hot",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["Jenny Crowe", "Spazkid", "ninjamuffin99"],
-
-    "freeplayColor": "#C864C8",
-    "freeplayIcon": "darnell"
+	"charters": [
+		"Jenny Crowe",
+		"Spazkid",
+		"ninjamuffin99"
+	],
+	"coders": [],
+	"freeplayIcon": "darnell",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "2hot",
+	"freeplayColor": "0xFFC864C8",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

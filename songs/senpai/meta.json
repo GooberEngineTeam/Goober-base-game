@@ -1,10 +1,20 @@
 {
-    "songName": "senpai",
-    "displayName": "Senpai",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#FF78BF",
-    "freeplayIcon": "senpai-pixel"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "senpai-pixel",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Senpai",
+	"freeplayColor": "0xFFFF78BF",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

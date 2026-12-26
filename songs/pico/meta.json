@@ -1,10 +1,20 @@
 {
-    "songName": "pico",
-    "displayName": "Pico",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#941653",
-    "freeplayIcon": "pico"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "pico",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Pico",
+	"freeplayColor": "0xFF941653",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

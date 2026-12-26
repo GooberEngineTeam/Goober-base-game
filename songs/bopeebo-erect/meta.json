@@ -1,12 +1,21 @@
 {
-    "songName": "bopeebo-erect",
-    "displayName": "Bopeebo (Erect)",
-
-    "composers": ["Kawai Sprite", "Saruky"],
-    "charters": ["Jenny Crowe", "fabs", "Spazkid"],
-
-    "difficulties": ["erect", "nightmare"],
-
-    "freeplayColor": "0xFF9271FD",
-    "freeplayIcon": "dad"
+	"charters": [
+		"Jenny Crowe",
+		"fabs",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "dad",
+	"difficulties": [
+		"erect",
+		"nightmare"
+	],
+	"composers": [
+		"Kawai Sprite",
+		"Saruky"
+	],
+	"displayName": "Bopeebo (Erect)",
+	"freeplayColor": "0xFF9271FD",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

@@ -12,7 +12,7 @@
 		"Kawai Sprite"
 	],
 	"displayName": "Roses (Erect)",
-	"freeplayColor": "#FF78BF",
+	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

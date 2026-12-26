@@ -1,10 +1,20 @@
 {
-    "songName": "south",
-    "displayName": "South",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#223344",
-    "freeplayIcon": "spooky"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "spooky",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "South",
+	"freeplayColor": "0xFF223344",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

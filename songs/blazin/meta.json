@@ -1,10 +1,20 @@
 {
-    "songName": "blazin",
-    "displayName": "Blazin'",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["fabs", "PhantomArcade"],
-
-    "freeplayColor": "#C864C8",
-    "freeplayIcon": "darnell"
+	"charters": [
+		"fabs",
+		"PhantomArcade"
+	],
+	"coders": [],
+	"freeplayIcon": "darnell",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Blazin'",
+	"freeplayColor": "0xFFC864C8",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

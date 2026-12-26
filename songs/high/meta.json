@@ -1,10 +1,20 @@
 {
-    "songName": "high",
-    "displayName": "High",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH"],
-
-    "freeplayColor": "#FC96D7",
-    "freeplayIcon": "mom"
+	"charters": [
+		"ninjamuffin99",
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "mom",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "High",
+	"freeplayColor": "0xFFFC96D7",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

@@ -1,10 +1,21 @@
 {
-    "songName": "philly-nice",
-    "displayName": "Philly Nice",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH", "Spazkid"],
-
-    "freeplayColor": "#941653",
-    "freeplayIcon": "pico"
+	"charters": [
+		"ninjamuffin99",
+		"MtH",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "pico",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Philly Nice",
+	"freeplayColor": "0xFF941653",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

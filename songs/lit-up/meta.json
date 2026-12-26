@@ -1,10 +1,20 @@
 {
-    "songName": "lit-up",
-    "displayName": "Lit Up",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["Jenny Crowe", "Spazkid"],
-
-    "freeplayColor": "#C864C8",
-    "freeplayIcon": "darnell"
+	"charters": [
+		"Jenny Crowe",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "darnell",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Lit Up",
+	"freeplayColor": "0xFFC864C8",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

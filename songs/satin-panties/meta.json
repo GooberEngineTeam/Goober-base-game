@@ -1,10 +1,21 @@
 {
-    "songName": "satin-panties",
-    "displayName": "Satin Panties",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["ninjamuffin99", "MtH", "Spazkid"],
-
-    "freeplayColor": "#FC96D7",
-    "freeplayIcon": "mom"
+	"charters": [
+		"ninjamuffin99",
+		"MtH",
+		"Spazkid"
+	],
+	"coders": [],
+	"freeplayIcon": "mom",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Satin Panties",
+	"freeplayColor": "0xFFFC96D7",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

@@ -1,10 +1,19 @@
 {
-    "songName": "darnell",
-    "displayName": "Darnell",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["fabs"],
-
-    "freeplayColor": "#C864C8",
-    "freeplayIcon": "darnell"
+	"charters": [
+		"fabs"
+	],
+	"coders": [],
+	"freeplayIcon": "darnell",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Darnell",
+	"freeplayColor": "0xFFC864C8",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

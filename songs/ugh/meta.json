@@ -1,10 +1,19 @@
 {
-    "songName": "ugh",
-    "displayName": "Ugh",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["MtH"],
-
-    "freeplayColor": "#F6B604",
-    "freeplayIcon": "tankman"
+	"charters": [
+		"MtH"
+	],
+	"coders": [],
+	"freeplayIcon": "tankman",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Ugh",
+	"freeplayColor": "0xFFF6B604",
+	"freeplayIconFrames": 2,
+	"artists": []
 }

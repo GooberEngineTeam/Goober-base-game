@@ -1,10 +1,21 @@
 {
-    "songName": "stress",
-    "displayName": "Stress",
-
-    "composers": ["Kawai Sprite"],
-    "charters": ["MtH", "Spazkid", "Hundrec"],
-
-    "freeplayColor": "#F6B604",
-    "freeplayIcon": "tankman"
+	"charters": [
+		"MtH",
+		"Spazkid",
+		"Hundrec"
+	],
+	"coders": [],
+	"freeplayIcon": "tankman",
+	"difficulties": [
+		"Easy",
+		"Normal",
+		"Hard"
+	],
+	"composers": [
+		"Kawai Sprite"
+	],
+	"displayName": "Stress",
+	"freeplayColor": "0xFFF6B604",
+	"freeplayIconFrames": 2,
+	"artists": []
 }
