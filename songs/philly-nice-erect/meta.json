@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "pico",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite (feat. Saruky)"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Philly Nice (Erect)",
-	"freeplayColor": "#941653",
+	"freeplayColor": "0xFF941653",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

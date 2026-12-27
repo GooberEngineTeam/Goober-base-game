@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "spirit-pixel",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Thorns",
 	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,

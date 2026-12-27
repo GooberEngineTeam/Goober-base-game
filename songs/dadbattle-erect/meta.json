@@ -6,6 +6,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "dad",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Dad Battle (Erect)",
 	"freeplayColor": "0xFF9271FD",
 	"freeplayIconFrames": 2,

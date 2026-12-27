@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "dad",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,6 +13,7 @@
 	"composers": [
 		"Xploshi (ft. Saster)"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Fresh (Pico Mix)",
 	"freeplayColor": "0xFF9271FD",
 	"freeplayIconFrames": 2,

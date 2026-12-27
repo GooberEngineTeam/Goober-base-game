@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "darnell",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,6 +13,7 @@
 	"composers": [
 		"Saruky"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Lit Up (BF Mix)",
 	"freeplayColor": "0xFFC864C8",
 	"freeplayIconFrames": 2,

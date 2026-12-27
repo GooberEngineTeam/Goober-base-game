@@ -6,6 +6,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "spooky",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -14,6 +15,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Spookeez",
 	"freeplayColor": "0xFF223344",
 	"freeplayIconFrames": 2,

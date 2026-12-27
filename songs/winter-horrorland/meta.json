@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "monster",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Bassetfilms"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Winter Horrorland",
 	"freeplayColor": "0xFFF9CF51",
 	"freeplayIconFrames": 2,

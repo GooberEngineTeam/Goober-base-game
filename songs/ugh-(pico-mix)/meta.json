@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "tankman",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,8 +13,9 @@
 	"composers": [
 		"tsuyunoshi (ft. Saruky)"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Ugh (Pico Mix)",
-	"freeplayColor": "#F6B604",
+	"freeplayColor": "0xFFF6B604",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

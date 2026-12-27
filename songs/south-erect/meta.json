@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "spooky",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite (feat. Saruky)"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "South (Erect)",
-	"freeplayColor": "0x223344",
+	"freeplayColor": "0xFF223344",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

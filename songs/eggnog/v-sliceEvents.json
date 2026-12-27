@@ -1,0 +1,46 @@
+{
+  "events": [
+    { "t": 0, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 3399, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 9800, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 15999, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 22400, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 28799, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 35200, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 41600, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 43200, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 44800, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 46400, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 48000, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 54599, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 60799, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 63999, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 67200, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 70400, "e": "FocusCamera", "v": { "char": 0 } },
+    {
+      "t": 73600,
+      "e": "FocusCamera",
+      "v": { "char": 0, "duration": 2, "ease": "CLASSIC", "x": -200, "y": 0 }
+    },
+    {
+      "t": 73700,
+      "e": "ZoomCamera",
+      "v": { "duration": 32, "ease": "expoOut", "mode": "stage", "zoom": 0.9 }
+    },
+    {
+      "t": 80000,
+      "e": "FocusCamera",
+      "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 }
+    },
+    {
+      "t": 80000,
+      "e": "ZoomCamera",
+      "v": { "duration": 32, "ease": "expoOut", "mode": "stage", "zoom": 1 }
+    },
+    { "t": 86400, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 88000, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 89600, "e": "FocusCamera", "v": { "char": 1 } },
+    { "t": 91200, "e": "FocusCamera", "v": { "char": 0 } }
+  ],
+  "generatedBy": "Friday Night Funkin' - v0.8.5"
+}

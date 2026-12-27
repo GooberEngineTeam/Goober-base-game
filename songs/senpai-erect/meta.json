@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "senpai-pixel",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Senpai (Erect)",
-	"freeplayColor": "#FF78BF",
+	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

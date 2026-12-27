@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "darnell",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Darnell (Erect)",
-	"freeplayColor": "#C864C8",
+	"freeplayColor": "0xFFC864C8",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

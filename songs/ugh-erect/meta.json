@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "tankman",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Ugh (Erect)",
-	"freeplayColor": "#F6B604",
+	"freeplayColor": "0xFFF6B604",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

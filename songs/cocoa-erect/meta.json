@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "parents",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Saster"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Cocoa (Erect)",
-	"freeplayColor": "#F9CF51",
+	"freeplayColor": "0xFFF9CF51",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

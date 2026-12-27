@@ -13,6 +13,7 @@
         "char": 0,
         "duration": 4,
         "ease": "CLASSIC",
+        "easeDir": "In",
         "x": 0,
         "y": 0
       },
@@ -73,6 +74,7 @@
       "v": {
         "duration": 1.5,
         "ease": "linear",
+        "easeDir": "In",
         "strumline": "both",
         "velocity": 1.3
       }
@@ -189,12 +191,6 @@
       "t": 71436,
       "e": "FocusCamera",
       "v": { "char": 1, "duration": 6, "ease": "CLASSIC", "x": 0, "y": 0 },
-      "_layer": "FocusCamera 1"
-    },
-    {
-      "t": 74938.0977279801,
-      "e": "FocusCamera",
-      "v": { "char": 0, "duration": 4 },
       "_layer": "FocusCamera 1"
     },
     {
@@ -320,6 +316,7 @@
         "absolute": false,
         "duration": 4,
         "ease": "linear",
+        "easeDir": "In",
         "scroll": 0.6,
         "strumline": "both"
       }
@@ -330,6 +327,7 @@
       "v": {
         "duration": 4,
         "ease": "linear",
+        "easeDir": "In",
         "strumline": "both",
         "velocity": 1.6
       }
@@ -353,6 +351,7 @@
       "v": {
         "duration": 4.5,
         "ease": "linear",
+        "easeDir": "In",
         "strumline": "both",
         "velocity": 0
       }
@@ -394,6 +393,7 @@
         "absolute": false,
         "duration": 4,
         "ease": "linear",
+        "easeDir": "In",
         "scroll": 1,
         "strumline": "both"
       }
@@ -430,6 +430,7 @@
         "absolute": false,
         "duration": 2,
         "ease": "linear",
+        "easeDir": "In",
         "scroll": 0.5,
         "strumline": "both"
       }
@@ -553,5 +554,5 @@
       "_layer": "FocusCamera 1"
     }
   ],
-  "generatedBy": "Friday Night Funkin' - v0.9.0"
+   "generatedBy": "Friday Night Funkin' - v0.9.0"
 }

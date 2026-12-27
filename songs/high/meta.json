@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "mom",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "High",
 	"freeplayColor": "0xFFFC96D7",
 	"freeplayIconFrames": 2,

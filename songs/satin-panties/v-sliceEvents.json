@@ -1,0 +1,27 @@
+{
+  "events": [
+    { "t": 0, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 2181, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 4636, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 8727, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 13090, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 17454, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 21818, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 26181, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 30545, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 34909, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 39272, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 43636, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 48272, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 52363, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 56727, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 61090, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 65454, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 69818, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 74181, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 78545, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 82909, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 85363, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } }
+  ],
+  "generatedBy": "Friday Night Funkin' - v0.8.5"
+}

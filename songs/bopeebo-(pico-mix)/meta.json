@@ -14,6 +14,8 @@
 		"That Andy Guy",
 		"Saruky"
 	],
+	"fpCapsuleStyle": "pico",
+	"fpCapsuleColor": "#CC9900",
 	"displayName": "Bopeebo (Pico Mix)",
 	"freeplayColor": "0xFF9271FD",
 	"freeplayIconFrames": 2,

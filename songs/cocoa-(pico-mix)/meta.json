@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "parents",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,8 +13,9 @@
 	"composers": [
 		"six impala (feat. Saruky)"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Cocoa (Pico Mix)",
-	"freeplayColor": "#F9CF51",
+	"freeplayColor": "0xFFF9CF51",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

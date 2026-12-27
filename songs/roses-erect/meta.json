@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "senpai-pixel",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,6 +12,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Roses (Erect)",
 	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,

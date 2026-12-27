@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "gf",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Tutorial",
 	"freeplayColor": "0xFFA5004D",
 	"freeplayIconFrames": 2,

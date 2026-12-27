@@ -1,0 +1,44 @@
+{
+  "events": [
+    { "t": 0, "e": "FocusCamera", "v": { "char": 0 } },
+    { "t": 6400, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 9600, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 12800, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    {
+      "t": 15583.3333333333,
+      "e": "PlayAnimation",
+      "v": { "anim": "cheer", "force": true, "target": "dad" }
+    },
+    { "t": 16000, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    {
+      "t": 18783.3333333333,
+      "e": "PlayAnimation",
+      "v": { "anim": "cheer", "force": true, "target": "boyfriend" }
+    },
+    { "t": 19200, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 25600, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 32000, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 35200, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 38400, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    {
+      "t": 41183.3333333333,
+      "e": "PlayAnimation",
+      "v": { "anim": "cheer", "force": true, "target": "dad" }
+    },
+    { "t": 41600, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    {
+      "t": 44383.3333333333,
+      "e": "PlayAnimation",
+      "v": { "anim": "cheer", "force": true, "target": "boyfriend" }
+    },
+    { "t": 44800, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 51200, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 57600, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 64000, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 70400, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 76800, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 83200, "e": "FocusCamera", "v": { "char": 1, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } },
+    { "t": 89600, "e": "FocusCamera", "v": { "char": 0, "duration": 4, "ease": "CLASSIC", "x": 0, "y": 0 } }
+  ],
+  "generatedBy": "Friday Night Funkin' - v0.8.5"
+}

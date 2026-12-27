@@ -6,6 +6,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "monster",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -14,6 +15,7 @@
 	"composers": [
 		"Bassetfilms"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Monster",
 	"freeplayColor": "0xFF223344",
 	"freeplayIconFrames": 2,

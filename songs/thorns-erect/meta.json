@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "spirit-pixel",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kawai Sprite (feat. Saster)"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Thorns (Erect)",
-	"freeplayColor": "#FF78BF",
+	"freeplayColor": "0xFFFF78BF",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

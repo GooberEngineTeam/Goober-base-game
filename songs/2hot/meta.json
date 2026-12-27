@@ -6,6 +6,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "darnell",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -14,8 +15,9 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "2hot",
-	"freeplayColor": "0xFFC864C8",
+	"freeplayColor": "0xC864C8",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "spooky",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,8 +13,9 @@
 	"composers": [
 		"six impala (feat. Saster)"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Spookeez (Pico Mix)",
-	"freeplayColor": "0x223344",
+	"freeplayColor": "0xFF223344",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

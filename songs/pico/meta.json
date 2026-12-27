@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "pico",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Pico",
 	"freeplayColor": "0xFF941653",
 	"freeplayIconFrames": 2,

@@ -5,6 +5,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "dad",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -13,6 +14,7 @@
 	"composers": [
 		"Kawai Sprite"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "Bopeebo",
 	"freeplayColor": "0xFF9271FD",
 	"freeplayIconFrames": 2,

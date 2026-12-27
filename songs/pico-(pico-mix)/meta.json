@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "pico",
+	"fpCapsuleColor": "0xCC9900",
 	"difficulties": [
 		"Easy",
 		"Normal",
@@ -12,8 +13,9 @@
 	"composers": [
 		"Metaroom (ft. Saster)"
 	],
+	"fpCapsuleStyle": "pico",
 	"displayName": "Pico (Pico Mix)",
-	"freeplayColor": "#941653",
+	"freeplayColor": "0xFF941653",
 	"freeplayIconFrames": 2,
 	"artists": []
 }

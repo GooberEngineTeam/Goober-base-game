@@ -4,6 +4,7 @@
 	],
 	"coders": [],
 	"freeplayIcon": "mom",
+	"fpCapsuleColor": "0xFF00CCFF",
 	"difficulties": [
 		"erect",
 		"nightmare"
@@ -11,8 +12,9 @@
 	"composers": [
 		"Kohta Takahashi (feat. Kawai Sprite)"
 	],
+	"fpCapsuleStyle": "default",
 	"displayName": "High (Erect)",
-	"freeplayColor": "#FC96D7",
+	"freeplayColor": "0xFFFC96D7",
 	"freeplayIconFrames": 2,
 	"artists": []
 }
