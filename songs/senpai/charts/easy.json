@@ -3,6 +3,7 @@
 		"stage": "school",
 		"gfVersion": "gf-pixel",
 		"events": [],
+		"arrowSkins": ["pixel", "pixel"],
 		"speed": 1.5,
 		"player1": "bf-pixel",
 		"player2": "senpai",

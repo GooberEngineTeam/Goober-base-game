@@ -1,15 +1,10 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				0,
-				0
+				9,
+				68
 			],
-			"anim": "danceLeft",
-			"fps": 24,
-			"name": "Idle0",
 			"indices": [
 				0,
 				1,
@@ -27,18 +22,18 @@
 				13,
 				14
 			],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "Idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				0,
-				0
+				9,
+				68
 			],
-			"anim": "danceRight",
-			"fps": 24,
-			"name": "Idle0",
 			"indices": [
 				15,
 				16,
@@ -56,133 +51,31 @@
 				28,
 				29
 			],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "Idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-120,
-				50
+				9,
+				68
 			],
-			"anim": "combo50",
-			"fps": 24,
-			"name": "ComboCheer0",
 			"indices": [],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "combo50",
+			"loop": false,
+			"name": "Cheer"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				0,
-				0
+				9,
+				68
 			],
-			"anim": "drop70",
-			"fps": 24,
-			"name": "Laugh0",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "laughCutscene",
-			"fps": 24,
-			"name": "Laugh0",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11,
-				7,
-				8,
-				9,
-				10,
-				11
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-50,
-				-25
-			],
-			"anim": "combo200",
-			"fps": 24,
-			"name": "ComboFawn0",
 			"indices": [
 				0,
 				1,
@@ -215,44 +108,69 @@
 				6,
 				6
 			],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "combo200",
+			"loop": false,
+			"name": "Fawn"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
+				9,
+				68
+			],
+			"indices": [
 				0,
-				52
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				7,
+				8,
+				9,
+				10,
+				11,
+				7,
+				8,
+				9,
+				10,
+				11,
+				7,
+				8,
+				9,
+				10,
+				11,
+				7,
+				8,
+				9,
+				10,
+				11,
+				7,
+				8,
+				9,
+				10,
+				11
 			],
-			"anim": "raiseKnife",
 			"fps": 24,
-			"name": "KnifeRaise0",
-			"indices": [],
-			"flipX": false
+			"flipX": false,
+			"flipY": false,
+			"anim": "drop70",
+			"loop": false,
+			"name": "Laugh"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				135,
-				52
+				9,
+				68
 			],
-			"anim": "lowerKnife",
-			"fps": 24,
-			"name": "KnifeLower0",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "hairBlowNormal",
-			"fps": 24,
-			"name": "HairBlow0",
 			"indices": [
 				0,
 				1,
@@ -263,18 +181,95 @@
 				2,
 				3
 			],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "hairBlowKnife",
+			"loop": false,
+			"name": "Idle (holding Knife with hair blowing)"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				0,
-				0
+				9,
+				68
 			],
-			"anim": "hairFallNormal",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
 			"fps": 24,
-			"name": "HairBlow0",
+			"flipX": false,
+			"flipY": false,
+			"anim": "hairFallKnife",
+			"loop": false,
+			"name": "Idle (holding Knife with hair blowing)"
+		},
+		{
+			"offsets": [
+				9,
+				68
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				0,
+				1,
+				2,
+				3
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "hairBlowNormal",
+			"loop": false,
+			"name": "Hair Blow"
+		},
+		{
+			"offsets": [
+				9,
+				68
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idleKnife",
+			"loop": false,
+			"name": "Idle (holding Knife)"
+		},
+		{
+			"offsets": [
+				9,
+				68
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "lowerKnife",
+			"loop": false,
+			"name": "Knife Lower"
+		},
+		{
+			"offsets": [
+				9,
+				68
+			],
 			"indices": [
 				0,
 				1,
@@ -294,40 +289,31 @@
 				15,
 				16
 			],
-			"flipX": false
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "hairFallNormal",
+			"loop": false,
+			"name": "Hair Blow"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-79,
-				51
+				9,
+				68
 			],
-			"anim": "hairBlowKnife",
+			"indices": [],
 			"fps": 24,
-			"name": "HairBlowKnife0",
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				0,
-				1,
-				2,
-				3
-			],
-			"flipX": false
+			"flipX": false,
+			"flipY": false,
+			"anim": "raiseKnife",
+			"loop": false,
+			"name": "Knife Raise"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
-				-79,
-				51
+				9,
+				68
 			],
-			"anim": "hairFallKnife",
-			"fps": 24,
-			"name": "HairBlowKnife0",
 			"indices": [
 				0,
 				1,
@@ -341,54 +327,42 @@
 				9,
 				10,
 				11,
-				12,
-				13,
-				14
-			],
-			"flipX": false
-		},
-		{
-			"offsets": [
-				-99,
-				52
-			],
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5,
-				6,
 				7,
 				8,
 				9,
+				10,
+				11,
+				7,
+				8,
 				9,
+				10,
+				11,
+				7,
+				8,
 				9,
+				10,
+				11,
+				7,
+				8,
 				9,
+				10,
+				11,
+				7,
+				8,
 				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9,
-				9
+				10,
+				11
 			],
 			"fps": 24,
 			"flipX": false,
 			"flipY": false,
-			"anim": "idleKnife",
-			"loop": true,
-			"name": "KnifeIdle0"
+			"anim": "laughCutscene",
+			"loop": false,
+			"name": "Laugh"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/Nene,characters/Nene_Hair_Blowing",
+	"image": "characters/nene",
 	"position": [
 		30,
 		0

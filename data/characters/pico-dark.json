@@ -1,41 +1,41 @@
 {
 	"animations": [
 		{
-			"offsets": [
-				112,
-				62
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				117,
+				64
+			],
 			"anim": "burpShit",
-			"flipX": false,
+			"fps": 24,
+			"name": "*BURP* ... Shit",
 			"indices": [],
-			"name": "*BURP* ... Shit"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				113,
-				63
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				117,
+				64
+			],
 			"anim": "burpSmile",
-			"flipX": false,
+			"fps": 24,
+			"name": "Burp Smile",
 			"indices": [],
-			"name": "Burp Smile"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				113,
-				63
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				117,
+				64
+			],
 			"anim": "burpSmileLong",
-			"flipX": false,
+			"fps": 24,
+			"name": "Burp Smile",
 			"indices": [
 				0,
 				1,
@@ -100,163 +100,163 @@
 				31,
 				31
 			],
-			"name": "Burp Smile"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				112,
-				63
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
-			"anim": "burpCensor",
-			"flipX": false,
-			"indices": [],
-			"name": "Burp Censor"
-		},
-		{
-			"offsets": [
-				63,
-				24
-			],
 			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "cheer",
-			"flipX": false,
-			"indices": [],
-			"name": "Pico YEAH cheer"
-		},
-		{
 			"offsets": [
 				117,
 				64
 			],
-			"flipY": false,
-			"loop": false,
+			"anim": "burpCensor",
 			"fps": 24,
-			"anim": "hey",
-			"flipX": false,
+			"name": "Burp Censor",
 			"indices": [],
-			"name": "Hey"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				62,
+				22
+			],
+			"anim": "cheer",
+			"fps": 24,
+			"name": "Pico YEAH cheer",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				118,
+				64
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "Hey",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				117,
+				64
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				116,
-				65
+				67
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "idle",
-			"flipX": false,
-			"indices": [],
-			"name": "Idle"
-		},
-		{
-			"offsets": [
-				125,
-				66
-			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
-			"flipX": false,
+			"fps": 24,
+			"name": "Up",
 			"indices": [],
-			"name": "Up"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				125,
-				66
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				116,
+				67
+			],
 			"anim": "singUPmiss",
-			"flipX": false,
+			"fps": 24,
+			"name": "Up Miss",
 			"indices": [],
-			"name": "Up Miss"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
-				120,
+				122,
 				66
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
-			"flipX": false,
+			"fps": 24,
+			"name": "Right",
 			"indices": [],
-			"name": "Right"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
-				120,
+				121,
+				67
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "Right Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				111,
+				64
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				111,
+				64
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "Left Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				122,
 				66
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHTmiss",
-			"flipX": false,
-			"indices": [],
-			"name": "Right Miss"
-		},
-		{
-			"offsets": [
-				113,
-				65
-			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"flipX": false,
-			"indices": [],
-			"name": "Left"
-		},
-		{
-			"offsets": [
-				113,
-				65
-			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFTmiss",
-			"flipX": false,
-			"indices": [],
-			"name": "Left Miss"
-		},
-		{
-			"offsets": [
-				108,
-				73
-			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"flipX": false,
+			"fps": 24,
+			"name": "Down",
 			"indices": [],
-			"name": "Down"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				108,
-				73
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				122,
+				65
+			],
 			"anim": "singDOWNmiss",
-			"flipX": false,
+			"fps": 24,
+			"name": "Down Miss",
 			"indices": [],
-			"name": "Down Miss"
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,
@@ -274,7 +274,7 @@
 	"gameover_character": "pico-playable",
 	"vslice_sustains": false,
 	"flip_x": true,
-	"healthbar_colour": -7613395,
+	"healthbar_colour": -4728747,
 	"camera_position": [
 		165,
 		-3

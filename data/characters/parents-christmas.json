@@ -1,251 +1,263 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
-				2,
-				0
+				47,
+				20
+			],
+			"loop": false,
+			"anim": "idle",
+			"fps": 24,
+			"name": "Parent Christmas Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				31,
+				33
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Parent Up Note Dad",
+			"indices": []
+		},
+		{
+			"offsets": [
+				31,
+				11
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Parent Down Note Dad",
+			"indices": []
+		},
+		{
+			"offsets": [
+				10,
+				11
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Parent Right Note Dad",
+			"indices": []
+		},
+		{
+			"offsets": [
+				10,
+				11
+			],
+			"loop": false,
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "Parent Right Note Mom",
+			"indices": []
+		},
+		{
+			"offsets": [
+				31,
+				11
+			],
+			"loop": false,
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "Parent Down Note Mom",
+			"indices": []
+		},
+		{
+			"offsets": [
+				60,
+				34
+			],
+			"loop": false,
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "Parent Left Note Mom",
+			"indices": []
+		},
+		{
+			"offsets": [
+				31,
+				35
+			],
+			"loop": false,
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "Parent Up Note Mom",
+			"indices": []
+		},
+		{
+			"offsets": [
+				47,
+				20
+			],
+			"indices": [
+				10,
+				11,
+				12
 			],
 			"fps": 24,
-			"anim": "idle",
-			"indices": [],
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-loop",
+			"loop": true,
 			"name": "Parent Christmas Idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
-				-47,
-				24
+				60,
+				34
 			],
-			"fps": 24,
-			"anim": "singUP",
 			"indices": [],
-			"name": "Parent Up Note Dad"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-31,
-				-29
-			],
 			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "Parent Down Note Dad"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-30,
-				16
-			],
-			"fps": 24,
+			"flipX": false,
+			"flipY": false,
 			"anim": "singLEFT",
-			"indices": [],
+			"loop": false,
 			"name": "Parent Left Note Dad"
 		},
 		{
-			"loop": false,
 			"offsets": [
-				-1,
-				-23
+				31,
+				33
+			],
+			"indices": [
+				10,
+				11,
+				12
 			],
 			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "Parent Right Note Dad"
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP-loop",
+			"loop": true,
+			"name": "Parent Up Note Dad"
 		},
 		{
-			"loop": false,
 			"offsets": [
-				-1,
-				-24
+				31,
+				35
+			],
+			"indices": [
+				10,
+				11,
+				12
 			],
 			"fps": 24,
-			"anim": "singRIGHT-alt",
-			"indices": [],
-			"name": "Parent Right Note Mom"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-30,
-				-27
-			],
-			"fps": 24,
-			"anim": "singDOWN-alt",
-			"indices": [],
-			"name": "Parent Down Note Mom"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-30,
-				15
-			],
-			"fps": 24,
-			"anim": "singLEFT-alt",
-			"indices": [],
-			"name": "Parent Left Note Mom"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				-47,
-				24
-			],
-			"fps": 24,
-			"anim": "singUP-alt",
-			"indices": [],
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP-alt-loop",
+			"loop": true,
 			"name": "Parent Up Note Mom"
 		},
 		{
-			"loop": true,
 			"offsets": [
-				2,
-				0
-			],
-			"anim": "idle-loop",
-			"fps": 24,
-			"name": "Parent Christmas Idle",
-			"indices": [
 				10,
-				11,
-				12,
-				13
-			]
-		},
-		{
-			"loop": true,
-			"offsets": [
-				-47,
-				24
+				11
 			],
-			"anim": "singUP-loop",
-			"fps": 24,
-			"name": "Parent Up Note Dad",
 			"indices": [
-				10,
-				11,
-				12,
-				13
-			]
-		},
-		{
-			"loop": true,
-			"offsets": [
-				-30,
-				16
-			],
-			"anim": "singLEFT-loop",
-			"fps": 24,
-			"name": "Parent Left Note Dad",
-			"indices": [
-				12,
-				13,
-				14,
-				15
-			]
-		},
-		{
-			"loop": true,
-			"offsets": [
-				-31,
-				-29
-			],
-			"anim": "singDOWN-loop",
-			"fps": 24,
-			"name": "Parent Down Note Dad",
-			"indices": [
-				11,
 				12,
 				13,
 				14
-			]
-		},
-		{
-			"loop": true,
-			"offsets": [
-				-1,
-				-23
 			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
 			"anim": "singRIGHT-loop",
-			"fps": 24,
-			"name": "Parent Right Note Dad",
-			"indices": [
-				12,
-				13,
-				14,
-				15
-			]
+			"loop": true,
+			"name": "Parent Right Note Dad"
 		},
 		{
-			"loop": true,
 			"offsets": [
-				-1,
-				-24
-			],
-			"anim": "singRIGHT-alt-loop",
-			"fps": 24,
-			"name": "Parent Right Note Mom",
-			"indices": [
-				11,
-				12,
-				13,
-				14
-			]
-		},
-		{
-			"loop": true,
-			"offsets": [
-				-47,
-				24
-			],
-			"anim": "singUP-alt-loop",
-			"fps": 24,
-			"name": "Parent Up Note Mom",
-			"indices": [
 				10,
+				11
+			],
+			"indices": [
 				11,
 				12,
 				13
-			]
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT-alt-loop",
+			"loop": true,
+			"name": "Parent Right Note Mom"
 		},
 		{
-			"loop": true,
 			"offsets": [
-				-30,
-				15
+				60,
+				34
 			],
+			"indices": [
+				12,
+				13,
+				14
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-loop",
+			"loop": true,
+			"name": "Parent Left Note Dad"
+		},
+		{
+			"offsets": [
+				60,
+				34
+			],
+			"indices": [
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
 			"anim": "singLEFT-alt-loop",
-			"fps": 24,
-			"name": "Parent Left Note Mom",
-			"indices": [
-				11,
-				12,
-				13,
-				14
-			]
+			"loop": true,
+			"name": "Parent Left Note Mom"
 		},
 		{
-			"loop": true,
 			"offsets": [
-				-30,
-				-27
+				31,
+				11
 			],
-			"anim": "singDOWN-alt-loop",
-			"fps": 24,
-			"name": "Parent Down Note Mom",
 			"indices": [
 				11,
 				12,
-				13,
-				14
-			]
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-loop",
+			"loop": true,
+			"name": "Parent Down Note Dad"
+		},
+		{
+			"offsets": [
+				31,
+				11
+			],
+			"indices": [
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-alt-loop",
+			"loop": true,
+			"name": "Parent Down Note Mom"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/mom_dad_christmas_assets",
+	"ghosts_enabled": false,
+	"image": "characters/parents-christmas",
 	"position": [
 		-500,
 		0
@@ -256,6 +268,7 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "parents",
 	"gameover_character": null,
+	"vslice_sustains": false,
 	"flip_x": false,
 	"healthbar_colour": -3907922,
 	"camera_position": [
@@ -263,6 +276,7 @@
 		0
 	],
 	"gameover_loop_sound": null,
+	"icon_count": 2,
 	"sing_duration": 4,
 	"scale": 1,
 	"_editor_isPlayer": false

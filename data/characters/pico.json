@@ -1,125 +1,94 @@
 {
-	"_editor_isPlayer": false,
 	"animations": [
 		{
-			"indices": [],
 			"offsets": [
-				0,
-				0
+				191,
+				63
 			],
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
 			"anim": "idle",
-			"loop": false,
-			"name": "Pico Idle Dance"
+			"flipX": false,
+			"indices": [],
+			"name": "Idle"
 		},
 		{
-			"indices": [],
 			"offsets": [
-				65,
-				9
+				191,
+				63
 			],
-			"fps": 24,
-			"anim": "singLEFT",
+			"flipY": false,
 			"loop": false,
-			"name": "Pico Note Right0"
-		},
-		{
-			"indices": [],
-			"offsets": [
-				-68,
-				-7
-			],
-			"fps": 24,
-			"anim": "singRIGHT",
-			"loop": false,
-			"name": "Pico NOTE LEFT0"
-		},
-		{
-			"indices": [],
-			"offsets": [
-				-60,
-				41
-			],
-			"fps": 24,
-			"anim": "singRIGHTmiss",
-			"loop": false,
-			"name": "Pico NOTE LEFT miss"
-		},
-		{
-			"indices": [],
-			"offsets": [
-				62,
-				64
-			],
-			"fps": 24,
-			"anim": "singLEFTmiss",
-			"loop": false,
-			"name": "Pico Note Right Miss"
-		},
-		{
-			"indices": [],
-			"offsets": [
-				-29,
-				27
-			],
-			"fps": 24,
-			"anim": "singUP",
-			"loop": false,
-			"name": "pico Up note0"
-		},
-		{
-			"indices": [],
-			"offsets": [
-				200,
-				-70
-			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"loop": false,
-			"name": "Pico Down Note0"
+			"flipX": false,
+			"indices": [],
+			"name": "Down"
 		},
 		{
-			"indices": [],
 			"offsets": [
-				210,
-				-28
+				191,
+				63
 			],
-			"fps": 24,
-			"anim": "singDOWNmiss",
+			"flipY": false,
 			"loop": false,
-			"name": "Pico Down Note MISS"
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "Right"
 		},
 		{
-			"indices": [],
 			"offsets": [
-				-19,
-				67
+				191,
+				63
 			],
-			"fps": 24,
-			"anim": "singUPmiss",
+			"flipY": false,
 			"loop": false,
-			"name": "pico Up note miss"
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				191,
+				63
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "Up"
 		}
 	],
-	"camera_position": [
-		50,
-		0
-	],
-	"dance_every": 2,
-	"flip_x": true,
-	"gameover_character": null,
-	"gameover_confirm_sound": null,
-	"gameover_intial_sound": null,
-	"gameover_loop_sound": null,
-	"healthbar_colour": -4728747,
-	"healthicon": "pico",
-	"image": "characters/Pico_FNF_assetss",
 	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/pico/basic",
 	"position": [
 		0,
 		300
 	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
 	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "pico",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -4728747,
+	"camera_position": [
+		50,
+		-100
+	],
+	"gameover_loop_sound": null,
+	"icon_count": 2,
+	"sing_duration": 4,
 	"scale": 1,
-	"sing_duration": 4
+	"_editor_isPlayer": false
 }

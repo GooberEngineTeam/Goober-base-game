@@ -1,25 +1,50 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				2,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
-			"indices": [],
-			"name": "GF Dancing Beat Hair blowing CAR"
+			"fps": 24,
+			"name": "GF Dancing Beat Hair blowing CAR",
+			"indices": []
 		},
 		{
 			"offsets": [
-				0,
-				0
+				6,
+				1
 			],
-			"loop": false,
-			"anim": "danceRight",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
 			"fps": 24,
-			"name": "GF Dancing Beat Hair blowing CAR",
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				6,
+				1
+			],
 			"indices": [
 				15,
 				16,
@@ -36,39 +61,70 @@
 				27,
 				28,
 				29
-			]
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "Idle"
 		},
 		{
 			"offsets": [
-				0,
-				0
+				6,
+				1
 			],
-			"loop": false,
-			"anim": "danceLeft",
-			"fps": 24,
-			"name": "GF Dancing Beat Hair blowing CAR",
 			"indices": [
-				30,
+				10,
+				11,
+				12,
+				25,
+				26,
+				27
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-loop",
+			"loop": true,
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				6,
+				2
+			],
+			"indices": [
 				0,
 				1,
 				2,
 				3,
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13,
-				14
-			]
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3,
+				3
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "duck",
+			"loop": false,
+			"name": "Duck"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/gfCar",
+	"ghosts_enabled": false,
+	"image": "characters/gf-car",
 	"position": [
 		0,
 		0
@@ -79,6 +135,7 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "gf",
 	"gameover_character": null,
+	"vslice_sustains": false,
 	"flip_x": false,
 	"healthbar_colour": -5963699,
 	"camera_position": [
@@ -86,6 +143,7 @@
 		0
 	],
 	"gameover_loop_sound": null,
+	"icon_count": 2,
 	"sing_duration": 4,
 	"scale": 1,
 	"_editor_isPlayer": false

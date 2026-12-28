@@ -1,56 +1,56 @@
 {
 	"animations": [
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				543,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "firstDeath",
-			"flipX": false,
+			"fps": 24,
+			"name": "intro",
 			"indices": [],
-			"name": "intro"
+			"flipX": false
 		},
 		{
+			"loop": true,
+			"flipY": false,
 			"offsets": [
 				543,
 				0
 			],
-			"flipY": false,
-			"loop": true,
-			"fps": 24,
 			"anim": "deathLoop",
-			"flipX": false,
+			"fps": 24,
+			"name": "loop",
 			"indices": [],
-			"name": "loop"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				543,
-				0
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
-			"anim": "deathConfirm",
-			"flipX": false,
-			"indices": [],
-			"name": "confirm"
-		},
-		{
+			"flipY": false,
 			"offsets": [
 				543,
 				0
 			],
-			"flipY": false,
-			"loop": true,
+			"anim": "deathConfirm",
 			"fps": 24,
-			"anim": "deathConfirm-loop",
-			"flipX": false,
+			"name": "confirm",
 			"indices": [],
-			"name": "confirm loop"
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				543,
+				0
+			],
+			"anim": "deathConfirm-loop",
+			"fps": 24,
+			"name": "confirm loop",
+			"indices": [],
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,

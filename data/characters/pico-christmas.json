@@ -1,6 +1,19 @@
 {
 	"animations": [
 		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				215,
+				265
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": [],
+			"flipX": false
+		},
+		{
 			"offsets": [
 				215,
 				265
@@ -8,125 +21,112 @@
 			"flipY": false,
 			"loop": false,
 			"fps": 24,
-			"anim": "idle",
+			"anim": "singDOWNmiss",
 			"flipX": false,
 			"indices": [],
-			"name": "Idle"
+			"name": "Down Miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
-			"anim": "singDOWNmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Down Miss",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				215,
-				265
-			],
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "Down",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFTmiss",
-			"fps": 24,
-			"name": "Left Miss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Left Miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "Left",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singRIGHTmiss",
-			"fps": 24,
-			"name": "Right Miss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Right Miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "Right",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singUPmiss",
-			"fps": 24,
-			"name": "Up Miss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Up Miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				215,
 				265
 			],
-			"anim": "singUP",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Up",
+			"anim": "singUP",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Up"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				220,
 				259
 			],
-			"anim": "firstDeath",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Death Intro",
+			"anim": "firstDeath",
+			"flipX": false,
 			"indices": [
 				1,
 				2,
@@ -177,33 +177,33 @@
 				46,
 				47
 			],
-			"flipX": false
+			"name": "Death Intro"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				220,
 				259
 			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
 			"anim": "deathConfirm",
-			"fps": 24,
-			"name": "Death Confirm",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Death Confirm"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				220,
 				259
 			],
-			"anim": "deathLoop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "Death Loop",
+			"anim": "deathLoop",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Death Loop"
 		}
 	],
 	"no_antialiasing": false,
@@ -221,7 +221,7 @@
 	"gameover_character": "pico-christmas",
 	"vslice_sustains": false,
 	"flip_x": true,
-	"healthbar_colour": -7613395,
+	"healthbar_colour": -4662955,
 	"camera_position": [
 		335,
 		-130

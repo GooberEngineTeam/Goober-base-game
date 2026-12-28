@@ -3,6 +3,7 @@
 		"stage": "schoolEvil",
 		"gfVersion": "gf-pixel",
 		"events": [],
+		"arrowSkins": ["pixel", "pixel"],
 		"speed": 1.7,
 		"player1": "bf-pixel",
 		"player2": "spirit",
