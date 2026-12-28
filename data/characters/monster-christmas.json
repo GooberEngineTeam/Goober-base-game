@@ -5,12 +5,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "idle",
 			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
 			"name": "Idle"
 		},
 		{
@@ -18,12 +18,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "idle-loop",
 			"loop": true,
+			"fps": 24,
+			"anim": "idle-loop",
+			"flipX": false,
+			"indices": [],
 			"name": "Idle Hold"
 		},
 		{
@@ -31,12 +31,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singDOWN-loop",
 			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN-loop",
+			"flipX": false,
+			"indices": [],
 			"name": "Down Hold"
 		},
 		{
@@ -44,12 +44,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singDOWN",
 			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
 			"name": "Down"
 		},
 		{
@@ -57,12 +57,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singLEFT-loop",
 			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"flipX": false,
+			"indices": [],
 			"name": "Left Hold"
 		},
 		{
@@ -70,12 +70,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singLEFT",
 			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
 			"name": "Left"
 		},
 		{
@@ -83,12 +83,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singRIGHT-loop",
 			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [],
 			"name": "Right Hold"
 		},
 		{
@@ -96,12 +96,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singRIGHT",
 			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
 			"name": "Right"
 		},
 		{
@@ -109,12 +109,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singUP-loop",
 			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [],
 			"name": "Up Hold"
 		},
 		{
@@ -122,12 +122,12 @@
 				2,
 				59
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singUP",
 			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
 			"name": "Up"
 		}
 	],

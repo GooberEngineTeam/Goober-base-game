@@ -137,7 +137,7 @@ function onStartCountdown()
 		picoPlayer.addAnimByPrefix("shoot", "shootPlayer", 24, false);
 		picoPlayer.addAnimByPrefix("cigarette", "cigarettePlayer", 24, false);
 		picoPlayer.addAnimByPrefix("explode", "explodePlayer", 24, false);
-		// picoPlayer.addAnimByPrefix("explodeLoop", "loopPlayer", 24, false);
+		picoPlayer.addAnimByPrefix("explodeLoop", "loopPlayer", 24, true);
 		picoPlayer.scrollFactor.set(1, 1);
 		picoPlayer.antialiasing = true;
 
@@ -145,7 +145,7 @@ function onStartCountdown()
 		picoOpponent.addAnimByPrefix("shoot", "shootOpponent", 24, false);
 		picoOpponent.addAnimByPrefix("cigarette", "cigaretteOpponent", 24, false);
 		picoOpponent.addAnimByPrefix("explode", "explodeOpponent", 24, false);
-		// picoOpponent.addAnimByPrefix("explodeLoop", "loopOpponent", 24, false);
+		picoOpponent.addAnimByPrefix("explodeLoop", "loopOpponent", 24, true);
 		picoOpponent.scrollFactor.set(1, 1);
 		picoOpponent.antialiasing = true;
 
@@ -159,7 +159,7 @@ function onStartCountdown()
 			bloodPool.zIndex = picoOpponent.zIndex - 1;
 			cigarette.zIndex = dadGroup.zIndex - 2;
 			
-			bloodPool.setPosition(dadGroup.x - 190, dadGroup.y + 690);
+			bloodPool.setPosition(dadGroup.x - 190, dadGroup.y + 740);
 			
 			cigarette.setPosition(boyfriendGroup.x - 125, boyfriendGroup.y + 510);
 			cigarette.flipX = true;
@@ -170,7 +170,7 @@ function onStartCountdown()
       		bloodPool.zIndex = picoOpponent.zIndex - 1;
       		cigarette.zIndex = dadGroup.zIndex - 1;
 			
-			bloodPool.setPosition(1300, 780);
+			bloodPool.setPosition(1275, 830);
 			cigarette.setPosition(dadGroup.x - 25, boyfriendGroup.y + 510);
 		}
 
@@ -279,8 +279,8 @@ function onStartCountdown()
 				bloodPool.alpha = 1;
 				extendBloodPool = true;
 
-				// if (playerShoot) picoOpponent.playAnim("explodeLoop", true, false, false);
-				// else picoPlayer.playAnim("explodeLoop", true, false, false);
+				if (playerShoot) picoOpponent.playAnim("explodeLoop", true, false, false);
+				else picoPlayer.playAnim("explodeLoop", true, false, false);
 			}
 		});
 
