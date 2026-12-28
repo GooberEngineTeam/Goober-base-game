@@ -12,6 +12,8 @@ var abotVis:ABotVis;
 var abot:FlxSpriteGroup;
 var started = false;
 
+var muzzleFlash:FlxSprite;
+
 function makeAdjustShader(_brightness, _hue, _contrast, _saturation)
 {
 	var shader:AdjustColorShader = new AdjustColorShader(_brightness, _hue, _contrast, _saturation);
@@ -56,6 +58,20 @@ function onCreatePost()
 	// add(aBot);
 	// stage.add(aBot);
 	gfGroup.add(aBot);
+
+	muzzleFlash = new FlxSprite(0, 0);
+    muzzleFlash.frames = Paths.getSparrowAtlas("characters/otis/muzzle-flashes/otis_flashes");
+    muzzleFlash.animation.addByPrefix('shoot1', 'shoot back0', 24, false);
+    muzzleFlash.animation.addByPrefix('shoot2', 'shoot back low0', 24, false);
+    muzzleFlash.animation.addByPrefix('shoot3', 'shoot forward0', 24, false);
+    muzzleFlash.animation.addByPrefix('shoot4', 'shoot forward low0', 24, false);
+    muzzleFlash.visible = false;
+
+    muzzleFlash.animation.onFrameChange.add(function()
+    {
+      updateMuzzle();
+    });
+    aBot.add(muzzleFlash);
 	
 	aBot.zIndex = 0;
 	gf.zIndex = 1;
@@ -78,6 +94,16 @@ function onCreatePost()
 	aBot.add(abotSpeaker);
 	
 	tempAnalyzer();
+}
+
+function updateMuzzle():Void
+{
+	if (muzzleFlash.animation.curAnim.curFrame > 1)
+	{
+		muzzleFlash.blend = null;
+	}
+
+	muzzleFlash.visible = !muzzleFlash.animation.finished;
 }
 
 var shit = [5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5];
@@ -174,5 +200,25 @@ function onSectionHit()
 			if (curSection > 0) prevSec = PlayState.SONG.notes[curSection - 1];
 			if (sec.mustHitSection != prevSec.mustHitSection) pupil.anim.play('lookin ' + (sec.mustHitSection ? 'right' : 'left'));
 		}
+	}
+}
+
+public function playPicoAnimation(direction:String)
+{
+	muzzleFlash.blend = 0;
+	switch (direction)
+	{
+		case "shoot1":
+			muzzleFlash.setPosition(gfGroup.x + 600, gfGroup.y);
+			muzzleFlash.animation.play('shoot1', true);
+		case "shoot2":
+			muzzleFlash.setPosition(gfGroup.x + 600, gfGroup.y - 50);
+			muzzleFlash.animation.play('shoot2', true);
+		case "shoot3":
+			muzzleFlash.setPosition(gfGroup.x - 550, gfGroup.y - 50);
+			muzzleFlash.animation.play('shoot3', true);
+		case "shoot4":
+			muzzleFlash.setPosition(gfGroup.x - 550, gfGroup.y - 100);
+			muzzleFlash.animation.play('shoot4', true);
 	}
 }

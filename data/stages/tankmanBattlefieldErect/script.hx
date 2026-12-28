@@ -220,6 +220,7 @@ function updateOtisCharts()
 		var animToPlay:String = anims[data.data];
 		gf.holdTimer = 0;
 		gf.playAnim(animToPlay, true);
+		playPicoAnimation(animToPlay);
 		var holdingTime = Conductor.songPosition - data.time;
 		if (data.length == 0 || data.length < holdingTime) otisAnims.shift();
 	}
