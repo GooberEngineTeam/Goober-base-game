@@ -1,158 +1,158 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-47,
 				1
 			],
-			"anim": "singRIGHT-censor",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "pico swear right",
+			"anim": "singRIGHT-censor",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "pico swear right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				100,
 				-84
 			],
-			"anim": "singDOWN-censor",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "pico swear down",
+			"anim": "singDOWN-censor",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "pico swear down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				12,
 				29
 			],
-			"anim": "singUP-censor",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "pico swear up",
+			"anim": "singUP-censor",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "pico swear up"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				82,
 				-12
 			],
-			"anim": "singLEFT-censor",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "pico swear left",
+			"anim": "singLEFT-censor",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "pico swear left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				97,
 				-40
 			],
-			"anim": "singDOWNmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico Down Note MISS",
+			"anim": "singDOWNmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico Down Note MISS"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				117,
 				63
 			],
-			"anim": "idle",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Idle",
+			"anim": "idle",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				122,
 				65
 			],
-			"anim": "singDOWN",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Down",
+			"anim": "singDOWN",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				111,
 				63
 			],
-			"anim": "singLEFT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Left",
+			"anim": "singLEFT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				122,
 				65
 			],
-			"anim": "singRIGHT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Right",
+			"anim": "singRIGHT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				116,
 				66
 			],
-			"anim": "singUP",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Up",
+			"anim": "singUP",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Up"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				69,
 				0
 			],
-			"anim": "burpShit",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "burp small plus talk pico",
+			"anim": "burpShit",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "burp small plus talk pico"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				69,
 				5
 			],
-			"anim": "burpSmileLong",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "burp big pico",
+			"anim": "burpSmileLong",
+			"flipX": false,
 			"indices": [
 				0,
 				1,
@@ -217,187 +217,187 @@
 				31,
 				31
 			],
-			"flipX": false
+			"name": "burp big pico"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				69,
 				5
 			],
-			"anim": "burpSmile",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "burp big pico",
+			"anim": "burpSmile",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "burp big pico"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				62,
 				23
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "cheer",
-			"fps": 24,
-			"name": "Pico YEAH cheer",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico YEAH cheer"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "cockCutscene",
-			"fps": 24,
-			"name": "Pico gun reload",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico gun reload"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "cock",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico gun reload",
+			"anim": "cock",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico gun reload"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				45,
 				67
 			],
-			"anim": "singUPmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "pico Up note miss",
+			"anim": "singUPmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "pico Up note miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-29,
 				49
 			],
-			"anim": "singRIGHTmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico Note Right Miss",
+			"anim": "singRIGHTmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico Note Right Miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				103,
 				24
 			],
-			"anim": "singLEFTmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico NOTE LEFT miss",
+			"anim": "singLEFTmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico NOTE LEFT miss"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				70,
 				2
 			],
-			"anim": "hey",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico HEY!!",
+			"anim": "hey",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico HEY!!"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				73,
 				2
 			],
-			"anim": "intro1",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico Gets Pissed",
+			"anim": "intro1",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico Gets Pissed"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				255,
 				231
 			],
-			"anim": "intro2",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "shoot and return",
+			"anim": "intro2",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "shoot and return"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				330,
 				232
 			],
-			"anim": "shoot",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "shoot hip pico",
+			"anim": "shoot",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "shoot hip pico"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-1,
 				41
 			],
-			"anim": "shootMISS",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico hit spray can",
+			"anim": "shootMISS",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Pico hit spray can"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-18,
 				81
 			],
-			"anim": "deathLoop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "DEATH PICO loop",
+			"anim": "deathLoop",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "DEATH PICO loop"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				225,
 				125
 			],
-			"anim": "firstDeath",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "DEATH PICO",
+			"anim": "firstDeath",
+			"flipX": false,
 			"indices": [
 				1,
 				2,
@@ -448,31 +448,31 @@
 				46,
 				47
 			],
-			"flipX": false
+			"name": "DEATH PICO"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				70,
 				277
 			],
-			"anim": "deathConfirm",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "DEATH PICO confirm",
+			"anim": "deathConfirm",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "DEATH PICO confirm"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				459,
 				1078
 			],
-			"anim": "firstDeathExplosion",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico Explosion Death",
+			"anim": "firstDeathExplosion",
+			"flipX": false,
 			"indices": [
 				1,
 				2,
@@ -567,18 +567,18 @@
 				91,
 				92
 			],
-			"flipX": false
+			"name": "Pico Explosion Death"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				459,
 				1078
 			],
-			"anim": "deathLoopExplosion",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "Pico Explosion Death",
+			"anim": "deathLoopExplosion",
+			"flipX": false,
 			"indices": [
 				92,
 				93,
@@ -609,18 +609,18 @@
 				118,
 				119
 			],
-			"flipX": false
+			"name": "Pico Explosion Death"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				459,
 				1078
 			],
-			"anim": "deathConfirmExplosion",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Pico Explode Death",
+			"anim": "deathConfirmExplosion",
+			"flipX": false,
 			"indices": [
 				120,
 				121,
@@ -702,20 +702,124 @@
 				197,
 				198
 			],
-			"flipX": false
+			"name": "Pico Explode Death"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				2,
 				0
 			],
-			"anim": "shit",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "burping pico censor",
+			"anim": "shit",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "burping pico censor"
+		},
+		{
+			"offsets": [
+				12,
+				29
+			],
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUP-censor-loop",
+			"loop": true,
+			"name": "pico swear up"
+		},
+		{
+			"offsets": [
+				-47,
+				1
+			],
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT-censor-loop",
+			"loop": true,
+			"name": "pico swear right"
+		},
+		{
+			"offsets": [
+				82,
+				-12
+			],
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-censor-loop",
+			"loop": true,
+			"name": "pico swear left"
+		},
+		{
+			"offsets": [
+				100,
+				-84
+			],
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-censor-loop",
+			"loop": true,
+			"name": "pico swear down"
 		}
 	],
 	"no_antialiasing": false,

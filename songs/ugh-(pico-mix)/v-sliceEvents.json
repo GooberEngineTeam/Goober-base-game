@@ -212,7 +212,7 @@
     {
       "t": 49101.5625,
       "e": "PlayAnimation",
-      "v": { "anim": "burpSmile", "force": false, "target": "boyfriend" }
+      "v": { "anim": "burpSmileLong", "force": false, "target": "boyfriend" }
     },
     {
       "t": 49125,
