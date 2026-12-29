@@ -69,17 +69,18 @@ function onLoad()
 
 function onCreatePost()
 {
-	// Create a single color shader and reuse it.
-    var colorShader:AdjustColorShader = new AdjustColorShader(0, 5, 0, 20);
+	if (ClientPrefs.shaders)
+	{
+		// Create a single color shader and reuse it.
+		var colorShader:AdjustColorShader = new AdjustColorShader(0, 5, 0, 20);
+		santa.shader = colorShader.shader;
+		dad.shader = colorShader.shader;
+		gf.shader = colorShader.shader;
+		boyfriend.shader = colorShader.shader;
 
-    santa.shader = colorShader.shader;
-	dad.shader = colorShader.shader;
-	gf.shader = colorShader.shader;
-	boyfriend.shader = colorShader.shader;
-
-    var colorShaderBoppers = new AdjustColorShader(20, 15, 0, 0);
-    bottomBoppers.shader = colorShaderBoppers.shader;
-
+		var colorShaderBoppers = new AdjustColorShader(20, 15, 0, 0);
+		bottomBoppers.shader = colorShaderBoppers.shader;
+	}
 }
 
 function onCountdownTick()
@@ -122,7 +123,7 @@ function startCutscene()
 	santaDead.x = -1300;
 	santaDead.y = 100;
 	santaDead.zIndex = santa.zIndex - 1;
-	santaDead.shader = santa.shader;
+	if (ClientPrefs.shaders) santaDead.shader = santa.shader;
 	santaDead.playAnim("die", true);
 	add(santaDead);
 
@@ -134,7 +135,7 @@ function startCutscene()
 	parentsShoot.x = -602;
 	parentsShoot.y = -3.5;
 	parentsShoot.zIndex = santaDead.zIndex - 1;
-	parentsShoot.shader = santa.shader;
+	if (ClientPrefs.shaders) parentsShoot.shader = santa.shader;
 
 	add(parentsShoot);
 	refreshZ(); // Apply z-index.

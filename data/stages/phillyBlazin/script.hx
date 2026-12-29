@@ -79,10 +79,13 @@ function onCreatePost() {
 	modManager.setValue("alpha", 1, 1);
 	modManager.setValue("opponentSwap", 0.5);
 
-	rainShader = new RainShader();
-	rainShader.scale = FlxG.height / 200;
-	rainShader.intensity = 0.5;
-	FlxG.camera.filters = [new ShaderFilter(rainShader)];
+	if (ClientPrefs.shaders)
+	{
+		rainShader = new RainShader();
+		rainShader.scale = FlxG.height / 200;
+		rainShader.intensity = 0.5;
+		FlxG.camera.filters = [new ShaderFilter(rainShader)];
+	}
 
 	boyfriendGroup.zIndex = 3000;
 	dadGroup.zIndex = 2000;
@@ -132,7 +135,7 @@ function onCreatePost() {
 function onUpdate(elapsed) {
 	if(scrollingSky != null) scrollingSky.scrollX -= elapsed * 35;
 
-	if(rainShader != null)
+	if(rainShader != null && ClientPrefs.shaders)
 	{
 		rainShader.updateViewInfo(FlxG.width, FlxG.height, FlxG.camera);
 		rainShader.update(elapsed * rainTimeScale);

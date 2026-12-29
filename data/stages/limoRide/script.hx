@@ -18,14 +18,17 @@ var danceDir:Bool = false;
 function onLoad()
 {
 	// Apply sky shader.
-    var skyOverlay:OverlayShader = new OverlayShader();
-    var sunOverlay:FlxSprite = new FlxSprite().loadGraphic(Paths.image('backgrounds/limo/limo-overlay'));
-    sunOverlay.setScale(2, 2, true);
-    skyOverlay.setBitmapOverlay(sunOverlay.pixels);
+	if (ClientPrefs.shaders)
+	{
+		var skyOverlay:OverlayShader = new OverlayShader();
+		var sunOverlay:FlxSprite = new FlxSprite().loadGraphic(Paths.image('backgrounds/limo/limo-overlay'));
+		sunOverlay.setScale(2, 2, true);
+		skyOverlay.setBitmapOverlay(sunOverlay.pixels);
+	}
     
 	var skyBG:BGSprite = new BGSprite('backgrounds/limo/limo-sunset', -120, -50, 0.1, 0.1);
 	skyBG.zIndex = 0;
-	skyBG.shader = skyOverlay;
+	if (ClientPrefs.shaders) skyBG.shader = skyOverlay;
 	add(skyBG);
 
 	if (!ClientPrefs.lowQuality)

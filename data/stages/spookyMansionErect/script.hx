@@ -23,11 +23,14 @@ var rain:RainShader;
 
 function onCreatePost()
 {
-	shader = new RainShader();
-	shader.scale = FlxG.height / 200 * 2;
-	shader.intensity = 0.4;
-	shader.spriteMode = true;
-	bgTrees.shader = shader;
+	if (ClientPrefs.shaders)
+	{
+		shader = new RainShader();
+		shader.scale = FlxG.height / 200 * 2;
+		shader.intensity = 0.4;
+		shader.spriteMode = true;
+		bgTrees.shader = shader;
+	}
 	
 	bfLight = new Character(0, 0, boyfriend.curCharacter == "pico-dark" ? 'pico-playable' : 'bf', true);
 	bfLight.flipX = false;
@@ -104,8 +107,11 @@ function onCreatePost()
 
 function onUpdate(elapsed)
 {
-	shader?.updateFrameInfo(bgTrees.frame);
-	shader?.update(elapsed);
+	if (ClientPrefs.shaders)
+	{
+		shader?.updateFrameInfo(bgTrees.frame);
+		shader?.update(elapsed);
+	}
 }
 
 function doLightningStrike(playSound:Bool, beat:Int):Void

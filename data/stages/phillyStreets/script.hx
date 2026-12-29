@@ -119,8 +119,7 @@ function onLoad()
 		darkenable.push(picoFade);
 	}
 
-	if (ClientPrefs.shaders)
-        setupRainShader();
+	if (ClientPrefs.shaders) setupRainShader();
 	
 	spraycanPile = new BGSprite('backgrounds/phillyStreets/SpraycanPile', 50, 420, 1, 1);
 	spraycanPile.zIndex = 5;
@@ -194,7 +193,7 @@ function onUpdate(elapsed)
 {
 	if (scrollingSky != null) scrollingSky.scrollX -= FlxG.elapsed * 22;
 
-	if (rainShader != null)
+	if (rainShader != null && ClientPrefs.shaders)
 	{
 		var remappedIntensityValue:Float = FlxMath.remapToRange(Conductor.songPosition, 0, (FlxG.sound.music != null ? FlxG.sound.music.length : 0),
 		rainShaderStartIntensity, rainShaderEndIntensity);
