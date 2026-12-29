@@ -1,137 +1,241 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				8,
 				2
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"indices": [],
-			"name": "Tankman Idle Dance"
+			"fps": 24,
+			"name": "Tankman Idle Dance",
+			"indices": []
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				76,
 				27
 			],
-			"anim": "augh",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "tankman ARGH",
+			"anim": "augh",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "tankman ARGH"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				95,
 				0
 			],
-			"anim": "beat it",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "tankman beat it",
+			"anim": "beat it",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "tankman beat it"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-6,
 				17
 			],
-			"anim": "laugh",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "tankman laugh",
+			"anim": "laugh",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "tankman laugh"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				96,
 				74
 			],
-			"anim": "singDOWN",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "down",
+			"anim": "singDOWN",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				95,
 				63
 			],
-			"anim": "singUP",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "up",
+			"anim": "singUP",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "up"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				95,
 				64
 			],
-			"anim": "singRIGHT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "right",
+			"anim": "singRIGHT",
+			"flipX": true,
 			"indices": [],
-			"flipX": true
+			"name": "right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				90,
 				69
 			],
-			"anim": "singLEFT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "left",
+			"anim": "singLEFT",
+			"flipX": true,
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-8,
+				-5
+			],
+			"anim": "ugh",
+			"fps": 24,
+			"name": "TANKMAN UGH",
+			"indices": [],
+			"flipX": true
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				15,
+				23
+			],
+			"anim": "hehPrettyGood",
+			"fps": 24,
+			"name": "PRETTY GOOD tankman",
 			"indices": [],
 			"flipX": true
 		},
 		{
 			"offsets": [
-				-8,
-				-5
+				51,
+				174
 			],
 			"indices": [],
 			"fps": 24,
-			"flipX": true,
+			"flipX": false,
 			"flipY": false,
-			"anim": "ugh",
+			"anim": "singUP-bloody",
 			"loop": false,
-			"name": "TANKMAN UGH"
+			"name": "Tankman UP note bloody"
+		},
+		{
+			"offsets": [
+				90,
+				61
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-bloody",
+			"loop": false,
+			"name": "Tankman Right Note bloody"
+		},
+		{
+			"offsets": [
+				-25,
+				21
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHT-bloody",
+			"loop": false,
+			"name": "Tankman Note Left bloody"
+		},
+		{
+			"offsets": [
+				74,
+				-101
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWN-bloody",
+			"loop": false,
+			"name": "Tankman DOWN note bloody"
+		},
+		{
+			"offsets": [
+				8,
+				54
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idle-bloody",
+			"loop": false,
+			"name": "Tankman Idle bloody"
 		},
 		{
 			"offsets": [
 				15,
-				23
+				92
 			],
 			"indices": [],
 			"fps": 24,
 			"flipX": true,
 			"flipY": false,
-			"anim": "hehPrettyGood",
+			"anim": "hehPrettyGood-bloody",
 			"loop": false,
-			"name": "PRETTY GOOD tankman"
+			"name": "PRETTY GOOD tankman bloody"
+		},
+		{
+			"offsets": [
+				155,
+				129
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": true,
+			"flipY": false,
+			"anim": "redheadsAnim",
+			"loop": false,
+			"name": "tankman redheads plus knife"
+		},
+		{
+			"offsets": [
+				7,
+				83
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": true,
+			"flipY": false,
+			"anim": "stressPicoEnding",
+			"loop": false,
+			"name": "tankman stress ending"
 		}
 	],
 	"no_antialiasing": false,
 	"ghosts_enabled": false,
-	"image": "characters/tankman/basic, characters/tankman/extra-animations",
+	"image": "characters/tankman/basic, characters/tankman/extra-animations, characters/tankman/bloody, backgrounds/tank/erect/cutscene/tankmanEnding",
 	"position": [
 		0,
 		240
