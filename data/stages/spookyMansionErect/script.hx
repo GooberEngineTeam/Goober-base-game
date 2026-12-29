@@ -281,3 +281,22 @@ function onUpdatePost()
 		}
 	}
 }
+
+function onVSliceEvent(name, values)
+{
+	switch(name)
+	{
+		case "PlayAnimation":
+			var target:Character = null;
+
+			switch (values.target.toLowerCase())
+			{
+				case "dad", "opponent": target = dadLight;
+				case 'boyfriend', 'bf', 'player': target = bfLight;
+				case 'girlfriend', 'gf': target = gfLight;
+			}
+
+			target.playAnim(values.anim, values.force);
+			target.specialAnim = true;
+	}
+}

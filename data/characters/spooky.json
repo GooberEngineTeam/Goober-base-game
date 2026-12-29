@@ -1,79 +1,92 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				130,
 				-10
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "note sing left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "note sing left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-130,
 				-14
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "spooky sing right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "spooky sing right"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-50,
 				-130
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "spooky DOWN note",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "spooky DOWN note"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "danceLeft",
+			"loop": false,
 			"fps": 12,
-			"name": "spooky dance idle",
+			"anim": "danceLeft",
 			"indices": [
 				0,
 				2,
 				6
-			]
+			],
+			"name": "spooky dance idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "danceRight",
+			"loop": false,
 			"fps": 12,
-			"name": "spooky dance idle",
+			"anim": "danceRight",
 			"indices": [
 				8,
 				10,
 				12,
 				14
-			]
+			],
+			"name": "spooky dance idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-20,
 				26
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "spooky UP NOTE",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "spooky UP NOTE"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				60,
+				30
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "Spookiez YEAH cheer",
+			"indices": [],
+			"flipX": false
 		},
 		{
 			"offsets": [
@@ -84,7 +97,7 @@
 			"fps": 24,
 			"flipX": false,
 			"flipY": false,
-			"anim": "hey",
+			"anim": "cheer",
 			"loop": false,
 			"name": "Spookiez YEAH cheer"
 		}

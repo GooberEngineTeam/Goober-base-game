@@ -1,106 +1,106 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				8,
 				2
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 24,
-			"name": "Tankman Idle Dance",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "Tankman Idle Dance"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				76,
 				27
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "augh",
-			"loop": false,
-			"name": "tankman ARGH"
+			"fps": 24,
+			"name": "tankman ARGH",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				95,
 				0
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "beat it",
-			"loop": false,
-			"name": "tankman beat it"
+			"fps": 24,
+			"name": "tankman beat it",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-6,
 				17
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "laugh",
-			"loop": false,
-			"name": "tankman laugh"
+			"fps": 24,
+			"name": "tankman laugh",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				96,
 				74
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "singDOWN",
-			"loop": false,
-			"name": "down"
+			"fps": 24,
+			"name": "down",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				95,
 				63
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "singUP",
-			"loop": false,
-			"name": "up"
+			"fps": 24,
+			"name": "up",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				95,
 				64
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "singRIGHT",
-			"loop": false,
-			"name": "right"
+			"fps": 24,
+			"name": "right",
+			"indices": [],
+			"flipX": true
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				90,
 				69
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": true,
-			"flipY": false,
 			"anim": "singLEFT",
-			"loop": false,
-			"name": "left"
+			"fps": 24,
+			"name": "left",
+			"indices": [],
+			"flipX": true
 		},
 		{
 			"offsets": [
@@ -111,7 +111,7 @@
 			"fps": 24,
 			"flipX": true,
 			"flipY": false,
-			"anim": "singUP-alt",
+			"anim": "ugh",
 			"loop": false,
 			"name": "TANKMAN UGH"
 		},
@@ -124,7 +124,7 @@
 			"fps": 24,
 			"flipX": true,
 			"flipY": false,
-			"anim": "singDOWN-alt",
+			"anim": "hehPrettyGood",
 			"loop": false,
 			"name": "PRETTY GOOD tankman"
 		}
